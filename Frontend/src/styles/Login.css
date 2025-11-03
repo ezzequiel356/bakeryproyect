@@ -1,0 +1,138 @@
+body {
+    background: radial-gradient(circle at top left, #111a3b, #0c122a);
+    overflow-y: hidden;
+}
+
+
+/* Fondo general */
+.login-container {
+    margin-top: -50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #f1f5ff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Caja principal */
+.login-container section {
+  background: #141b36;
+  border: 1px solid #1f2747;
+  border-radius: 16px;
+  padding: 40px 50px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+  width: 360px;
+}
+
+/* Título */
+.login-container h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  color: #f7f9ff;
+}
+
+/* Formulario */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Inputs */
+.form input {
+  background-color: #0f1631;
+  border: 1px solid #263057;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e6ebff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form input::placeholder {
+  color: #8c96c4;
+}
+
+.form input:focus {
+  border-color: #4679f6;
+  background-color: #121a3c;
+}
+
+/* Botón */
+.form button {
+  background-color: #3b6df3;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.form button:hover {
+  background-color: #2f5ad3;
+}
+
+/* Mensaje de error */
+.error {
+  color: #ff6b6b;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Nueva clase 1 */
+.small-text {
+  font-size: 0.8rem;
+  color: #7480b3;
+  text-align: center;
+  margin-top: -6px;
+}
+
+/* Nueva clase 2 */
+.clock {
+    justify-content: center;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 0.8rem;
+    color: #7480b3;
+}
+
+
+/* Contenedor del PIN + botón "Ver" */
+.pin-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Input del PIN */
+.pin-container input {
+  flex: 1; /* ocupa todo el ancho restante */
+  background-color: #0f1631;
+  border: 1px solid #263057;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #e6ebff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.pin-container input:focus {
+  border-color: #4679f6;
+  background-color: #121a3c;
+}
+
+
+/* Labels (Empleado / PIN) */
+.form label {
+  color: #dbe2ff;
+  font-weight: 600;
+  font-size: 0.95rem;
+}

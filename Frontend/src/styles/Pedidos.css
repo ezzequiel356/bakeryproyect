@@ -1,0 +1,189 @@
+/* Fondo y tipografía base */
+.pedidos-container {
+  min-height: 100vh;
+  background: radial-gradient(1200px 800px at 10% 0%, #111a3b 0%, #0c122a 60%, #0b1126 100%);
+  color: #e9eeff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 20px;
+}
+
+/* NUEVA: contenedor interno para unificar ancho con Inicio (1050px) */
+.pedidos-inner {
+  width: 100%;
+  max-width: 1050px;
+}
+
+/* Header de la página */
+.pedidos-header {
+  background: #141b36;
+  border: 1px solid #1f2747;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+  margin-bottom: 18px;
+}
+
+.pedidos-header h1 {
+  margin: 0;
+  font-size: 1.7rem;
+  color: #f7f9ff;
+  letter-spacing: 0.3px;
+}
+
+.pedidos-header p {
+  color: #aab8e8;
+  margin-top: 8px;
+  font-size: 0.98rem;
+}
+
+/* Caja de contenido central */
+.pedidos-content {
+  background: #141b36;
+  border: 1px solid #1f2747;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.32);
+}
+
+/* Botón genérico, consistente con Inicio */
+.btn {
+  background-color: #3b6df3;
+  border: 1px solid #2e56c4;
+  color: #ffffff;
+  font-size: 1rem;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.05s ease;
+}
+
+.btn:hover {
+  background-color: #2f5ad3;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+/* Utilidades opcionales por si agregás inputs o tablas luego */
+.pedidos-content .row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pedidos-content input,
+.pedidos-content select {
+  background-color: #0f1631;
+  border: 1px solid #263057;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #e6ebff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.pedidos-content input:focus,
+.pedidos-content select:focus {
+  border-color: #4679f6;
+  background-color: #121a3c;
+}
+
+/* Tabla base para futuros pedidos */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.table th, .table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #22305a;
+}
+
+.table thead th {
+  background: #172045;
+  color: #dfe6ff;
+}
+
+.table tbody tr:hover {
+  background: rgba(70, 121, 246, 0.08);
+}
+
+
+.pedidos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.pedidos-info {
+  display: flex;
+  flex-direction: column; /* apila h1 y p verticalmente */
+}
+
+.pedidos-info h1 {
+  margin: 0;
+}
+
+.pedidos-info p {
+  font-size: 1rem;
+}
+
+.salir-btn {
+  padding: 8px 16px;
+  border: 1px solid #3a6ff7;
+  color: #3a6ff7;
+  background: transparent;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.salir-btn:hover {
+  background-color: #3a6ff7;
+  color: #fff;
+}
+
+
+
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Limita el ancho de los inputs/selects dentro de las celdas */
+.table td input,
+.table td select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #111a2e;
+  border: 1px solid #2a3970;
+  color: #e6edff;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 0.9rem;
+}
+
+/* Hace que los botones de Guardar/Cancelar no estiren las celdas */
+.table td .btn {
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+/* Evita que la tabla se expanda en altura al activar edición */
+.table tr {
+  vertical-align: middle;
+}
